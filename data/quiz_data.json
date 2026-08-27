@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which keyword is used to define a function in Python?",
+    "options": ["func", "def", "function", "define"],
+    "correct_idx": 1,
+    "explanation": "'def' is short for define and is used to declare functions in Python."
+  },
+  {
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "What is the output of type([]) in Python?",
+    "options": ["<class 'tuple'>", "<class 'dict'>", "<class 'list'>", "<class 'set'>"],
+    "correct_idx": 2,
+    "explanation": "Square brackets [] denote a list literal in Python."
+  },
+  {
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "Which built-in module is used for regular expressions in Python?",
+    "options": ["regex", "pyre", "re", "string.re"],
+    "correct_idx": 2,
+    "explanation": "The 're' module provides regular expression matching operations."
+  },
+  {
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What does CPU stand for?",
+    "options": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Central Power Unit"],
+    "correct_idx": 1,
+    "explanation": "CPU stands for Central Processing Unit."
+  },
+  {
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "What is the time complexity of searching in a balanced Binary Search Tree?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n log n)"],
+    "correct_idx": 2,
+    "explanation": "Balanced BSTs halve the search space at each step, resulting in O(log n) time."
+  }
+]
